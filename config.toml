@@ -1,0 +1,7 @@
+# Put this file at  .streamlit/config.toml  (same folder as secrets.toml)
+[theme]
+base = "dark"
+primaryColor = "#FF5A36"
+backgroundColor = "#12151B"
+secondaryBackgroundColor = "#1A1F29"
+textColor = "#EDF0F6"
